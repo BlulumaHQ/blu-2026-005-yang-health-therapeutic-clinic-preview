@@ -39,7 +39,7 @@ const Header = () => {
           <img src={yangLogo} alt="Yang's Health Therapeutic Clinic" className="h-12 w-12 rounded-full object-cover" />
           <div className="hidden sm:block">
             <span className="text-section-dark-foreground font-heading text-lg font-semibold leading-tight block">
-              {t("Yang's Health", "百醫堂")}
+              {t("Yang's Health", "百医堂")}
             </span>
             <span className="text-gold-light text-xs tracking-widest uppercase">
               {t("Therapeutic Clinic", "健康治疗中心")}

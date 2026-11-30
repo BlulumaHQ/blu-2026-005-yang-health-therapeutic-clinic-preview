@@ -22,9 +22,9 @@ const Contact = () => {
           <div className="max-w-3xl mx-auto">
             {/* Info */}
             <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp}>
-              <p className="text-gold text-xs tracking-[0.3em] uppercase mb-3">{t("Contact Information", "联系信息")}</p>
+              <p className="text-gold text-xs tracking-[0.3em] uppercase mb-3">{t("Contact Information", "联系方式")}</p>
               <h2 className="font-heading text-3xl md:text-4xl text-foreground font-light mb-6">
-                {t("We'd Love to Hear From You", "期待您的来电")}
+                {t("We'd Love to Hear From You", "欢迎来电咨询")}
               </h2>
               <div className="decorative-line !mx-0 mb-8" />
 
@@ -69,7 +69,7 @@ const Contact = () => {
       <section className="bg-section-dark section-padding">
         <div className="container mx-auto">
           <div className="text-center mb-10">
-            <p className="text-gold text-xs tracking-[0.3em] uppercase mb-3">{t("Find Us", "找到我们")}</p>
+            <p className="text-gold text-xs tracking-[0.3em] uppercase mb-3">{t("Find Us", "交通指南")}</p>
             <h2 className="font-heading text-3xl md:text-4xl text-section-dark-foreground font-light mb-4">
               {t("Our Location", "我们的位置")}
             </h2>
@@ -94,11 +94,11 @@ const Contact = () => {
             {/* Parker Place Map */}
             <div>
               <h3 className="font-heading text-xl text-section-dark-foreground mb-4">
-                {t("Parker Place Mall Directory", "百家店商场导览")}
+                {t("Parker Place Mall Directory", "百家店商场平面图")}
               </h3>
               <img src={parkerPlaceMap} alt="Parker Place Mall Map - Unit 1140" className="w-full rounded-sm shadow-lg" />
               <p className="text-section-dark-foreground/60 text-sm mt-3 text-center">
-                {t("We are located at Unit 1140, Lower Level", "我们位于底层1140号单元")}
+                {t("We are located at Unit 1140, Lower Level", "我们在商场下层 1140 号铺位")}
               </p>
             </div>
           </div>

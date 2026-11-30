@@ -16,7 +16,7 @@ const Footer = () => {
             <div className="flex items-center gap-3 mb-4">
               <img src={yangLogo} alt="Yang's Health" className="h-14 w-14 rounded-full object-cover" />
               <div>
-                <h3 className="font-heading text-xl text-gold">{t("Yang's Health", "百醫堂")}</h3>
+                <h3 className="font-heading text-xl text-gold">{t("Yang's Health", "百医堂")}</h3>
                 <p className="text-xs tracking-widest text-section-dark-foreground/60 uppercase">
                   {t("Therapeutic Clinic", "健康治疗中心")}
                 </p>
@@ -25,7 +25,7 @@ const Footer = () => {
             <p className="text-sm text-section-dark-foreground/70 leading-relaxed">
               {t(
                 "Professional Traditional Chinese Medicine and Registered Massage Therapy in the heart of Richmond.",
-                "位于列治文中心的专业中医和注册按摩治疗诊所。"
+                "列治文专业中医针灸与注册按摩（RMT）诊所。"
               )}
             </p>
           </div>

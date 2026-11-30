@@ -1,11 +1,11 @@
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import { useLang } from "@/contexts/LangContext";
-import heroBg from "@/assets/rmt-service.webp";
-import acupunctureImg from "@/assets/acupuncture-service.webp";
-import cuppingImg from "@/assets/cupping-service.webp";
-import acupressureImg from "@/assets/acupressure-service.webp";
-import moxibustionImg from "@/assets/moxibustion-service.webp";
+import heroBg from "@/assets/yangs-health-massage-01.webp";
+import acupunctureImg from "@/assets/yangs-health-acupuncture-01.webp";
+import cuppingImg from "@/assets/yangs-health-cupping-01.webp";
+import acupressureImg from "@/assets/yangs-health-acupressure-01.webp";
+import moxibustionImg from "@/assets/yangs-health-moxibustion-01.webp";
 import clinicImg from "@/assets/clinic-storefront.webp";
 import celiaImg from "@/assets/celia-yang.jpg";
 import philipImg from "@/assets/philip-lu.jpg";
@@ -22,10 +22,10 @@ const Index = () => {
   const { t } = useLang();
 
   const services = [
-    { img: acupunctureImg, en: "Acupuncture", zh: "针灸", descEn: "Traditional needle therapy targeting meridians to restore energy flow and relieve pain.", descZh: "传统针刺疗法，疏通经络，恢复气血流通，缓解疼痛。" },
-    { img: cuppingImg, en: "Cupping", zh: "拔罐", descEn: "Ancient technique using suction cups to improve circulation and release muscle tension.", descZh: "古法拔罐，促进血液循环，缓解肌肉紧张。" },
-    { img: acupressureImg, en: "Acupressure", zh: "推拿", descEn: "Targeted pressure point therapy to regulate qi, relieve stress, and restore balance.", descZh: "穴位按压疗法，调节气血，缓解压力，恢复平衡。" },
-    { img: moxibustionImg, en: "Moxibustion", zh: "艾灸", descEn: "Warming therapy using mugwort to stimulate acupoints and boost immunity.", descZh: "艾草温灸疗法，温通经脉，增强免疫力。" },
+    { img: acupunctureImg, en: "Acupuncture", zh: "针灸", descEn: "Traditional needle therapy targeting meridians to restore energy flow and relieve pain.", descZh: "疏通经络、调和气血，缓解各类疼痛。" },
+    { img: cuppingImg, en: "Cupping", zh: "拔罐", descEn: "Ancient technique using suction cups to improve circulation and release muscle tension.", descZh: "促进血液循环，放松紧绷肌肉。" },
+    { img: acupressureImg, en: "Acupressure", zh: "推拿", descEn: "Targeted pressure point therapy to regulate qi, relieve stress, and restore balance.", descZh: "按压穴位，调理气血，舒缓压力。" },
+    { img: moxibustionImg, en: "Moxibustion", zh: "艾灸", descEn: "Warming therapy using mugwort to stimulate acupoints and boost immunity.", descZh: "温通经络，驱寒养身，增强抵抗力。" },
   ];
 
   return (
@@ -41,16 +41,16 @@ const Index = () => {
           variants={{ visible: { transition: { staggerChildren: 0.2 } } }}
         >
           <motion.p variants={fadeUp} className="text-gold-light text-xs md:text-sm tracking-[0.3em] uppercase mb-4">
-            {t("Yang's Health Therapeutic Clinic", "百醫堂健康治疗中心")}
+            {t("Yang's Health Therapeutic Clinic", "百医堂健康治疗中心")}
           </motion.p>
           <motion.h1 variants={fadeUp} className="font-heading text-4xl md:text-6xl lg:text-7xl text-section-dark-foreground font-light leading-tight mb-6">
-            {t("Years of Experience.", "多年经验。")}
+            {t("Years of Experience.", "多年临床经验，")}
             <br />
-            <span className="italic text-gold">{t("A Lifetime of Relaxation.", "一生的放松。")}</span>
+            <span className="italic text-gold">{t("A Lifetime of Relaxation.", "一辈子的轻松自在。")}</span>
           </motion.h1>
           <motion.div variants={fadeUp} className="decorative-line mb-6" />
           <motion.p variants={fadeUp} className="text-section-dark-foreground/80 text-sm md:text-base tracking-wider mb-8">
-            {t("Where Pressure Becomes Pleasure", "让压力变成享受")}
+            {t("Where Pressure Becomes Pleasure", "把压力按走，把舒适留下")}
           </motion.p>
           <motion.div variants={fadeUp} className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
@@ -89,13 +89,13 @@ const Index = () => {
               {t("Welcome to Our Clinic", "欢迎来到我们的诊所")}
             </motion.p>
             <motion.h2 variants={fadeUp} className="font-heading text-3xl md:text-5xl text-foreground font-light mb-4">
-              {t("Enjoy a Healing Experience", "享受治愈体验")}
+              {t("Enjoy a Healing Experience", "在这里好好放松")}
             </motion.h2>
             <motion.div variants={fadeUp} className="decorative-line mb-6" />
             <motion.p variants={fadeUp} className="text-muted-foreground leading-relaxed mb-6">
               {t(
                 "Yang's Health Therapeutic Clinic provides complete individual treatment in the heart of Richmond. We focus on alleviating discomfort associated with everyday occupational stresses, muscular over-use, and chronic pain conditions through clinically-oriented healthcare options.",
-                "百醫堂健康治疗中心位于列治文中心，提供全面的个人治疗服务。我们专注于通过临床导向的医疗保健方案，缓解日常职业压力、肌肉过度使用和慢性疼痛带来的不适。"
+                "百医堂健康治疗中心位于列治文中心，提供中医针灸与注册按摩一站式服务。我们专注于缓解工作劳损、肌肉过度使用和慢性疼痛带来的不适。"
               )}
             </motion.p>
             <motion.div variants={fadeUp}>
@@ -164,7 +164,7 @@ const Index = () => {
             <div className="md:w-1/2">
               <p className="text-gold text-xs tracking-[0.3em] uppercase mb-3">{t("Insurance Accepted", "接受保险")}</p>
               <h2 className="font-heading text-3xl md:text-4xl text-section-dark-foreground font-light mb-6">
-                {t("We Accept Direct Billing", "我们接受直接保险报销")}
+                {t("We Accept Direct Billing", "支持保险直接结算")}
               </h2>
               <div className="decorative-line !mx-0 mb-6" />
               <div className="space-y-4 text-section-dark-foreground/80">
@@ -174,7 +174,7 @@ const Index = () => {
                     <strong className="text-section-dark-foreground">ICBC:</strong>{" "}
                     {t(
                       "Car crash patients receive 24 sessions of acupuncture/RMT within the first 12 weeks. No fee and no doctor referral needed.",
-                      "车祸患者在前12周内可获得24次针灸/RMT治疗。无需费用，无需医生转介。"
+                      "车祸后 12 周内可享 24 次针灸 / RMT 治疗，个人零付费，无需医生转介。"
                     )}
                   </p>
                 </div>
@@ -184,22 +184,22 @@ const Index = () => {
                     <strong className="text-section-dark-foreground">MSP:</strong>{" "}
                     {t(
                       "Covers $23.00 per visit for premium assistance (limit of 10 combined visits per year).",
-                      "MSP保费补助每次覆盖$23.00（每年限10次综合就诊）。"
+                      "符合 MSP 保费补助资格者，每次报销 $23（每年合计最多 10 次）。"
                     )}
                   </p>
                 </div>
                 <div className="flex items-start gap-3">
                   <Shield className="text-gold shrink-0 mt-0.5" size={18} />
                   <p className="text-sm">
-                    <strong className="text-section-dark-foreground">{t("Extended Health:", "延伸医疗保险：")}</strong>{" "}
-                    {t("Usually covers 70–100% of fees.", "通常覆盖70-100%的费用。")}
+                    <strong className="text-section-dark-foreground">{t("Extended Health:", "补充医疗保险：")}</strong>{" "}
+                    {t("Usually covers 70–100% of fees.", "通常可报销 70–100%。")}
                   </p>
                 </div>
                 <div className="flex items-start gap-3">
                   <Shield className="text-gold shrink-0 mt-0.5" size={18} />
                   <p className="text-sm">
                     <strong className="text-section-dark-foreground">WCB:</strong>{" "}
-                    {t("Workers' Compensation Board claims accepted.", "接受工伤赔偿委员会索赔。")}
+                    {t("Workers' Compensation Board claims accepted.", "接受 WorkSafeBC 工伤理赔。")}
                   </p>
                 </div>
               </div>
@@ -214,14 +214,14 @@ const Index = () => {
           <div className="text-center mb-12">
             <p className="text-gold text-xs tracking-[0.3em] uppercase mb-3">{t("Our Practitioners", "我们的医师")}</p>
             <h2 className="font-heading text-3xl md:text-5xl text-foreground font-light mb-4">
-              {t("Meet Our Team", "认识我们的团队")}
+              {t("Meet Our Team", "我们的团队")}
             </h2>
             <div className="decorative-line" />
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
             {[
               { img: celiaImg, name: t("Dr. Celia Yang", "杨医师"), role: t("TCM Practitioner / Acupuncturist", "中医师 / 针灸师") },
-              { img: philipImg, name: t("Dr. Philip Lu", "陆医师"), role: t("Registered Massage Therapist", "注册按摩治疗师") },
+              { img: philipImg, name: t("Dr. Philip Lu", "陆治疗师"), role: t("Registered Massage Therapist", "注册按摩治疗师") },
             ].map((member) => (
               <motion.div
                 key={member.name}
@@ -261,7 +261,7 @@ const Index = () => {
           </div>
           <div className="flex flex-col items-center gap-3">
             <Phone className="text-gold" size={28} />
-            <h3 className="font-heading text-xl text-section-dark-foreground">{t("Call Us", "致电我们")}</h3>
+            <h3 className="font-heading text-xl text-section-dark-foreground">{t("Call Us", "电话预约")}</h3>
             <a href="tel:6042854968" className="text-gold-light text-sm hover:text-gold transition-colors">(604) 285-4968</a>
           </div>
         </div>
@@ -271,16 +271,16 @@ const Index = () => {
       <section className="relative section-padding bg-background text-center overflow-hidden">
         <img src={sectionBg} alt="" className="absolute inset-0 w-full h-full object-cover opacity-[0.05]" />
         <div className="container mx-auto max-w-2xl relative z-10">
-          <p className="text-gold text-xs tracking-[0.3em] uppercase mb-3">{t("Ready to Feel Better?", "准备好感受更好了吗？")}</p>
+          <p className="text-gold text-xs tracking-[0.3em] uppercase mb-3">{t("Ready to Feel Better?", "身体不舒服？")}</p>
           <h2 className="font-heading text-3xl md:text-5xl text-foreground font-light mb-6">
-            {t("Our Hands Let You Really Feel Better", "让我们的双手让您真正感到舒适")}
+            {t("Our Hands Let You Really Feel Better", "用我们的双手，让您真正舒服起来")}
           </h2>
           <div className="decorative-line mb-6" />
           <Link
             to="/contact-us/"
             className="inline-block px-10 py-4 bg-gold text-primary-foreground text-sm uppercase tracking-widest hover:opacity-90 transition-opacity"
           >
-            {t("Book Your Visit Today", "今天就预约")}
+            {t("Book Your Visit Today", "马上预约")}
           </Link>
         </div>
       </section>

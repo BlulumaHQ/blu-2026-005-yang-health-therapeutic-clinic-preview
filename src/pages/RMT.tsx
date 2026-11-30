@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { useLang } from "@/contexts/LangContext";
 import PageBanner from "@/components/PageBanner";
-import rmtImg from "@/assets/rmt-service.webp";
+import rmtImg from "@/assets/yangs-health-massage-01.webp";
 import { Link } from "react-router-dom";
 
 const fadeUp = {
@@ -40,13 +40,13 @@ const RMT = () => {
                 <p>
                   {t(
                     "Registered Massage Therapy involves the manipulation of soft tissues of the body including muscles, connective tissue, tendons, ligaments, and joints. It is a clinically-oriented healthcare option that helps alleviate discomfort associated with everyday occupational stresses, muscular over-use, and chronic pain conditions.",
-                    "注册按摩治疗涉及对身体软组织的操作，包括肌肉、结缔组织、肌腱、韧带和关节。这是一种以临床为导向的医疗保健选择，有助于缓解与日常职业压力、肌肉过度使用和慢性疼痛相关的不适。"
+                    "注册按摩治疗针对身体软组织进行手法调理，包括肌肉、结缔组织、肌腱、韧带和关节。可有效缓解工作劳损、肌肉过度使用和慢性疼痛带来的不适。"
                   )}
                 </p>
                 <p>
                   {t(
                     "Our Registered Massage Therapist provides customized treatment plans to address your specific needs, whether you're recovering from an injury, managing chronic pain, or simply seeking relaxation and stress relief.",
-                    "我们的注册按摩治疗师提供定制的治疗方案，以满足您的特定需求，无论您是受伤后恢复、管理慢性疼痛，还是仅仅寻求放松和减压。"
+                    "我们的注册按摩治疗师会根据您的情况制定个性化方案，无论是伤后康复、慢性疼痛调理，还是单纯放松减压，都能帮到您。"
                   )}
                 </p>
               </div>
@@ -62,9 +62,9 @@ const RMT = () => {
       <section className="section-padding bg-section-dark">
         <div className="container mx-auto">
           <div className="text-center mb-12">
-            <p className="text-gold text-xs tracking-[0.3em] uppercase mb-3">{t("Our Rates", "我们的价格")}</p>
+            <p className="text-gold text-xs tracking-[0.3em] uppercase mb-3">{t("Our Rates", "收费标准")}</p>
             <h2 className="font-heading text-3xl md:text-5xl text-section-dark-foreground font-light mb-4">
-              {t("RMT Pricing", "按摩治疗价格")}
+              {t("RMT Pricing", "按摩价目表")}
             </h2>
             <div className="decorative-line" />
           </div>
@@ -85,7 +85,7 @@ const RMT = () => {
             ))}
           </div>
           <p className="text-center text-section-dark-foreground/50 text-xs mt-6 tracking-wider">
-            {t("All prices include GST", "所有价格包含GST")}
+            {t("All prices include GST", "以上价格均已含 GST")}
           </p>
         </div>
       </section>
@@ -98,7 +98,7 @@ const RMT = () => {
           <p className="text-muted-foreground text-sm leading-relaxed">
             {t(
               "Please note that the full private fee will be charged for cancellations made with less than 24 hours' notice. We appreciate your understanding.",
-              "请注意，如取消预约不足24小时通知，将收取全额私人费用。感谢您的理解。"
+              "如需取消预约，请至少提前 24 小时通知，否则将全额收费。感谢您的理解。"
             )}
           </p>
         </div>
@@ -108,7 +108,7 @@ const RMT = () => {
       <section className="section-padding bg-secondary text-center">
         <div className="container mx-auto max-w-2xl">
           <h2 className="font-heading text-3xl md:text-4xl text-foreground font-light mb-4">
-            {t("Book Your Massage Today", "今天就预约按摩")}
+            {t("Book Your Massage Today", "马上预约按摩")}
           </h2>
           <div className="decorative-line mb-6" />
           <Link

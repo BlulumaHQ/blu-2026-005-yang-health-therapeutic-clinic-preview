@@ -1,4 +1,4 @@
-import pageBannerBg from "@/assets/page-banner-bg.jpg";
+import pageBannerBg from "@/assets/yangs-health-banner-01.webp";
 
 interface PageBannerProps {
   title: string;
