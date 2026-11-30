@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import { useLang } from "@/contexts/LangContext";
-import heroBg from "@/assets/yangs-health-massage-01.webp";
+import heroBg from "@/assets/yangs-health-hero-01.webp";
 import acupunctureImg from "@/assets/yangs-health-acupuncture-01.webp";
 import cuppingImg from "@/assets/yangs-health-cupping-01.webp";
 import acupressureImg from "@/assets/yangs-health-acupressure-01.webp";
@@ -221,7 +221,7 @@ const Index = () => {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
             {[
               { img: celiaImg, name: t("Dr. Celia Yang", "杨医师"), role: t("TCM Practitioner / Acupuncturist", "中医师 / 针灸师") },
-              { img: philipImg, name: t("Dr. Philip Lu", "陆治疗师"), role: t("Registered Massage Therapist", "注册按摩治疗师") },
+              { img: philipImg, name: t("Dr. Philip Lu", "陆医师"), role: t("Registered Massage Therapist", "注册按摩治疗师") },
             ].map((member) => (
               <motion.div
                 key={member.name}

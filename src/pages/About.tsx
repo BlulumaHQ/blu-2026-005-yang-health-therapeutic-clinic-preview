@@ -83,12 +83,12 @@ const About = () => {
               <div className="w-64 h-64 mx-auto mb-6 rounded-full overflow-hidden border-2 border-gold/30">
                 <img src={philipImg} alt="Dr. Philip Lu" className="w-full h-full object-cover object-top" />
               </div>
-              <h3 className="font-heading text-2xl text-foreground mb-1">{t("Dr. Philip Lu", "陆治疗师")}</h3>
+              <h3 className="font-heading text-2xl text-foreground mb-1">{t("Dr. Philip Lu", "陆医师")}</h3>
               <p className="text-gold text-sm tracking-wider mb-4">{t("Registered Massage Therapist (RMT)", "注册按摩治疗师")}</p>
               <p className="text-muted-foreground text-sm leading-relaxed max-w-sm mx-auto">
                 {t(
                   "Dr. Lu is a licensed Registered Massage Therapist with expertise in treating soft tissue injuries, chronic pain, and stress-related conditions. He combines therapeutic techniques for optimal results.",
-                  "陆治疗师是持牌注册按摩治疗师（RMT），擅长软组织损伤、慢性疼痛和压力相关问题的调理，会灵活结合多种手法。"
+                  "陆医师是持牌注册按摩治疗师（RMT），擅长软组织损伤、慢性疼痛和压力相关问题的调理，会灵活结合多种手法。"
                 )}
               </p>
             </motion.div>
