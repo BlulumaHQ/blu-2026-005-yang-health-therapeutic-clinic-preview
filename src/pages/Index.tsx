@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import { useLang } from "@/contexts/LangContext";
-import heroBg from "@/assets/yangs-health-hero-01.webp";
+import HomeHero from "@/components/HomeHero";
 import acupunctureImg from "@/assets/yangs-health-acupuncture-01.webp";
 import cuppingImg from "@/assets/yangs-health-cupping-01.webp";
 import acupressureImg from "@/assets/yangs-health-acupressure-01.webp";
@@ -30,49 +30,7 @@ const Index = () => {
 
   return (
     <div>
-      {/* Hero */}
-      <section className="relative h-screen min-h-[600px] flex items-center justify-center overflow-hidden">
-        <img src={heroBg} alt="" className="absolute inset-0 w-full h-full object-cover" />
-        <div className="absolute inset-0 bg-black/55" />
-        <motion.div
-          className="relative z-10 text-center px-4 max-w-3xl mx-auto"
-          initial="hidden"
-          animate="visible"
-          variants={{ visible: { transition: { staggerChildren: 0.2 } } }}
-        >
-          <motion.p variants={fadeUp} className="text-gold-light text-xs md:text-sm tracking-[0.3em] uppercase mb-4">
-            {t("Yang's Health Therapeutic Clinic", "百医堂健康治疗中心")}
-          </motion.p>
-          <motion.h1 variants={fadeUp} className="font-heading text-4xl md:text-6xl lg:text-7xl text-section-dark-foreground font-light leading-tight mb-6">
-            {t("Years of Experience.", "多年临床经验，")}
-            <br />
-            <span className="italic text-gold">{t("A Lifetime of Relaxation.", "一辈子的轻松自在。")}</span>
-          </motion.h1>
-          <motion.div variants={fadeUp} className="decorative-line mb-6" />
-          <motion.p variants={fadeUp} className="text-section-dark-foreground/80 text-sm md:text-base tracking-wider mb-8">
-            {t("Where Pressure Becomes Pleasure", "把压力按走，把舒适留下")}
-          </motion.p>
-          <motion.div variants={fadeUp} className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link
-              to="/contact-us/"
-              className="inline-block px-8 py-3 bg-gold text-primary-foreground text-sm uppercase tracking-widest hover:opacity-90 transition-opacity"
-            >
-              {t("Book Your Visit", "预约就诊")}
-            </Link>
-            <Link
-              to="/registered-massage-therapy/"
-              className="inline-block px-8 py-3 border border-gold text-gold text-sm uppercase tracking-widest hover:bg-gold hover:text-primary-foreground transition-colors"
-            >
-              {t("View Our Rates", "查看价格")}
-            </Link>
-          </motion.div>
-        </motion.div>
-
-        {/* Scroll indicator */}
-        <div className="absolute bottom-8 left-1/2 -translate-x-1/2 z-10">
-          <div className="w-px h-12 bg-gold/40 mx-auto animate-pulse" />
-        </div>
-      </section>
+      <HomeHero />
 
       {/* Welcome / About Preview - with decorative background */}
       <section className="relative section-padding bg-background overflow-hidden">
