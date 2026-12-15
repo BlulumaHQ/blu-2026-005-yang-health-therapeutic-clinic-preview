@@ -81,10 +81,17 @@ const Header = () => {
           </a>
         </nav>
 
-        {/* Mobile toggle */}
-        <button onClick={() => setIsOpen(!isOpen)} className="xl:hidden text-section-dark-foreground p-2">
-          {isOpen ? <X size={24} /> : <Menu size={24} />}
-        </button>
+        {/* Mobile: language switch stays visible, then menu toggle */}
+        <div className="xl:hidden flex items-center gap-3">
+          <div className="flex items-center gap-2 whitespace-nowrap" aria-label="Language">
+            <button onClick={() => setLang("en")} className={`text-xs uppercase tracking-wider transition-colors ${lang === "en" ? "text-gold" : "text-section-dark-foreground/60"}`}>EN</button>
+            <span className="text-section-dark-foreground/40">|</span>
+            <button onClick={() => setLang("zh")} className={`text-xs tracking-wider transition-colors ${lang === "zh" ? "text-gold" : "text-section-dark-foreground/60"}`}>中文</button>
+          </div>
+          <button onClick={() => setIsOpen(!isOpen)} className="text-section-dark-foreground p-2" aria-label="Menu">
+            {isOpen ? <X size={24} /> : <Menu size={24} />}
+          </button>
+        </div>
       </div>
 
       {/* Mobile Menu */}
@@ -102,12 +109,7 @@ const Header = () => {
                 {lang === "en" ? item.en : item.zh}
               </Link>
             ))}
-            <div className="flex items-center gap-3 pt-2 border-t border-gold/20">
-              <button onClick={() => setLang("en")} className={`text-xs ${lang === "en" ? "text-gold" : "text-section-dark-foreground/60"}`}>EN</button>
-              <span className="text-section-dark-foreground/40">|</span>
-              <button onClick={() => setLang("zh")} className={`text-xs ${lang === "zh" ? "text-gold" : "text-section-dark-foreground/60"}`}>中文</button>
-            </div>
-            <a href="tel:6042854968" className="flex items-center gap-2 text-gold text-sm pt-2">
+            <a href="tel:6042854968" className="flex items-center gap-2 text-gold text-sm pt-2 border-t border-gold/20">
               <Phone size={14} /> (604) 285-4968
             </a>
           </nav>
