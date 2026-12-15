@@ -48,12 +48,12 @@ const Header = () => {
         </Link>
 
         {/* Desktop Nav */}
-        <nav className="hidden lg:flex items-center gap-6">
+        <nav className="hidden xl:flex items-center gap-5">
           {navItems.map((item) => (
             <Link
               key={item.path}
               to={item.path}
-              className={`text-sm tracking-wider uppercase transition-colors duration-200 hover:text-gold ${
+              className={`whitespace-nowrap text-sm tracking-wider uppercase transition-colors duration-200 hover:text-gold ${
                 location.pathname === item.path ? "text-gold" : "text-section-dark-foreground"
               }`}
             >
@@ -77,19 +77,19 @@ const Header = () => {
           </div>
           <a href="tel:6042854968" className="flex items-center gap-2 text-gold text-sm ml-2">
             <Phone size={14} />
-            <span className="hidden xl:inline">(604) 285-4968</span>
+            <span className="hidden 2xl:inline whitespace-nowrap">(604) 285-4968</span>
           </a>
         </nav>
 
         {/* Mobile toggle */}
-        <button onClick={() => setIsOpen(!isOpen)} className="lg:hidden text-section-dark-foreground p-2">
+        <button onClick={() => setIsOpen(!isOpen)} className="xl:hidden text-section-dark-foreground p-2">
           {isOpen ? <X size={24} /> : <Menu size={24} />}
         </button>
       </div>
 
       {/* Mobile Menu */}
       {isOpen && (
-        <div className="lg:hidden bg-section-dark/98 backdrop-blur-md border-t border-gold/20">
+        <div className="xl:hidden bg-section-dark/98 backdrop-blur-md border-t border-gold/20">
           <nav className="container mx-auto py-4 px-4 flex flex-col gap-3">
             {navItems.map((item) => (
               <Link
