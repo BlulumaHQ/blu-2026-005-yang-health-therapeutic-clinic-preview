@@ -6,9 +6,11 @@ import massageImg from "@/assets/yangs-health-hero-01.webp";
 import acupunctureImg from "@/assets/yangs-health-acupuncture-01.webp";
 import clinicImg from "@/assets/clinic-storefront.webp";
 
-// H01 Flow Field. The header is transparent and overlays the hero, so the copy keeps a top offset.
+// H01 Flow Field. The header (72px) is transparent and runs over the hero, so every target below adds 72px
+// and the copy keeps a top offset. Phone max(440, min(560, 100svh-72-120)) + 72 · tablet portrait min(70svh, 640) + 72 ·
+// laptop/desktop min(80svh, 750, 100svh-72-64) + 72, never below 460 + 72.
 const HERO_H =
-  "h-[max(480px,min(600px,calc(100svh-90px)))] md:h-[min(72svh,680px)] lg:h-[max(520px,min(80svh,750px,calc(100svh-70px)))]";
+  "h-[max(512px,min(632px,calc(100svh-120px)))] md:h-[calc(min(70svh,640px)+72px)] lg:h-[max(532px,min(calc(80svh+72px),822px,calc(100svh-64px)))]";
 
 type Cta = { label: string; to?: string; href?: string };
 
@@ -24,14 +26,14 @@ function Copy({ eyebrow, title, body, main = false, primary, secondary }: {
 }) {
   const H = main ? "h1" : "h2";
   return (
-    <div className="container mx-auto flex h-full flex-col justify-center px-4 pt-16 md:pt-20">
-      <div className="flex max-w-[620px] flex-col gap-5">
+    <div className="container mx-auto flex h-full flex-col justify-center px-4 pb-14 pt-20 lg:pt-24">
+      <div className="flex max-w-[620px] flex-col gap-4 md:gap-5 [@media(max-height:760px)]:gap-3">
         <p data-hero-in className="text-xs uppercase tracking-[0.3em] text-gold-light md:text-sm">{eyebrow}</p>
-        <H data-hero-title className="font-heading text-[clamp(38px,5.6vw,76px)] font-light leading-[1.05] text-section-dark-foreground">
+        <H data-hero-title className="font-heading text-[clamp(34px,min(5.6vw,8.4svh),76px)] font-light leading-[1.05] text-section-dark-foreground">
           {title}
         </H>
         <div data-hero-in className="h-px w-20 bg-gold" />
-        <p data-hero-in className="max-w-[500px] text-sm leading-relaxed tracking-wide text-section-dark-foreground/80 md:text-base">{body}</p>
+        <p data-hero-in className="max-w-[500px] text-sm leading-relaxed tracking-wide text-section-dark-foreground/80 md:text-base [@media(max-height:700px)]:hidden">{body}</p>
         <div data-hero-in className="flex flex-wrap gap-3 pt-1">
           <CtaLink c={primary} cls={btnSolid} />
           {secondary && <CtaLink c={secondary} cls={btnLine} />}
